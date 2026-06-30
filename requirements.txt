@@ -1,0 +1,17 @@
+# Install the PyTorch build appropriate for your CUDA/CPU platform first:
+# https://pytorch.org/get-started/locally/
+torch>=2.1
+torchvision>=0.16
+
+accelerate>=1.0
+datasets>=2.18
+diffusers>=0.30
+einops>=0.7
+numpy>=1.26
+opencv-python>=4.8
+peft>=0.12
+Pillow>=10.0
+safetensors>=0.4
+tqdm>=4.66
+transformers>=4.44
+
